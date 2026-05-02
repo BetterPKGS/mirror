@@ -2,6 +2,7 @@ dir {
  murl:https://github.com/jrsoftware/issrc/releases/download/is-6_7_1/innosetup-6.7.1.exe
  if {mirror.type.ext(exe)}
  exec {murl} when complete download
+ ver:latest
 }
 
 settings {
